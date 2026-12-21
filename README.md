@@ -42,7 +42,7 @@ The only images that ever leave your Mac are screenshots you add to a report you
 ## Price
 
 1. **Free to use:** the first hour of checking each day is free forever. On the day you install, every feature works all day.
-2. **To keep it on all day:** $29 once. One Mac, every 1.x update. No subscription, no account.
+2. **To keep it on all day:** $29 once. One Mac, free updates for life. No subscription, no account.
 3. **Refunds:** full refund within 14 days, no questions.
 
 ## Source code
